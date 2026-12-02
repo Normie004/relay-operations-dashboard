@@ -1,6 +1,6 @@
 # Operations Performance Dashboard
 
-A runnable teaching example demonstrating **Python data preparation → SQLite/SQL → Java Spring Boot REST APIs → React/TypeScript dashboard**. All data are synthetic. This is NOT a reproduction of proprietary employer code or a claim about work completed at a previous company.
+A runnable example demonstrating **Python data preparation → SQLite/SQL → Java Spring Boot REST APIs → React/TypeScript dashboard**. All data are synthetic. This is NOT a reproduction of proprietary employer code or a claim about work completed at a previous company.
 
 ## What it is
 - A Python ETL script that checks and loads request records into SQLite.
